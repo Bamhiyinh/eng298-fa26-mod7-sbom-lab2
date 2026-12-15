@@ -1,0 +1,60 @@
+7,9c7,9
+< ii  apt                           2.6.1                          amd64        commandline package manager
+< ii  apt-transport-https           2.6.1                          all          transitional package for https support
+< ii  apt-utils                     2.6.1                          amd64        package management related utility programs
+---
+> ii  apt                           2.6.2                          amd64        commandline package manager
+> ii  apt-transport-https           2.6.2                          all          transitional package for https support
+> ii  apt-utils                     2.6.2                          amd64        package management related utility programs
+72c72
+< ii  libapt-pkg6.0:amd64           2.6.1                          amd64        package management runtime library
+---
+> ii  libapt-pkg6.0:amd64           2.6.2                          amd64        package management runtime library
+87,91c87,91
+< ii  libc-bin                      2.36-9+deb12u14                amd64        GNU C Library: Binaries
+< ii  libc-dev-bin                  2.36-9+deb12u14                amd64        GNU C Library: Development binaries
+< ii  libc-l10n                     2.36-9+deb12u14                all          GNU C Library: localization files
+< ii  libc6:amd64                   2.36-9+deb12u14                amd64        GNU C Library: Shared libraries
+< ii  libc6-dev:amd64               2.36-9+deb12u14                amd64        GNU C Library: Development Libraries and Header Files
+---
+> ii  libc-bin                      2.36-9+deb12u15                amd64        GNU C Library: Binaries
+> ii  libc-dev-bin                  2.36-9+deb12u15                amd64        GNU C Library: Development binaries
+> ii  libc-l10n                     2.36-9+deb12u15                all          GNU C Library: localization files
+> ii  libc6:amd64                   2.36-9+deb12u15                amd64        GNU C Library: Shared libraries
+> ii  libc6-dev:amd64               2.36-9+deb12u15                amd64        GNU C Library: Development Libraries and Header Files
+195,198c195,198
+< ii  libpam-modules:amd64          1.5.2-6+deb12u2                amd64        Pluggable Authentication Modules for PAM
+< ii  libpam-modules-bin            1.5.2-6+deb12u2                amd64        Pluggable Authentication Modules for PAM - helper binaries
+< ii  libpam-runtime                1.5.2-6+deb12u2                all          Runtime support for the PAM library
+< ii  libpam0g:amd64                1.5.2-6+deb12u2                amd64        Pluggable Authentication Modules library
+---
+> ii  libpam-modules:amd64          1.5.2-6+deb12u3                amd64        Pluggable Authentication Modules for PAM
+> ii  libpam-modules-bin            1.5.2-6+deb12u3                amd64        Pluggable Authentication Modules for PAM - helper binaries
+> ii  libpam-runtime                1.5.2-6+deb12u3                all          Runtime support for the PAM library
+> ii  libpam0g:amd64                1.5.2-6+deb12u3                amd64        Pluggable Authentication Modules library
+218,219c218,219
+< ii  libsasl2-2:amd64              2.1.28+dfsg-10                 amd64        Cyrus SASL - authentication abstraction library
+< ii  libsasl2-modules-db:amd64     2.1.28+dfsg-10                 amd64        Cyrus SASL - pluggable authentication modules (DB)
+---
+> ii  libsasl2-2:amd64              2.1.28+dfsg-10+deb12u1         amd64        Cyrus SASL - authentication abstraction library
+> ii  libsasl2-modules-db:amd64     2.1.28+dfsg-10+deb12u1         amd64        Cyrus SASL - pluggable authentication modules (DB)
+282,284c282,284
+< ii  libzstd1:amd64                1.5.4+dfsg2-5                  amd64        fast lossless compression algorithm
+< ii  linux-libc-dev:amd64          6.1.190-1                      amd64        Linux support headers for userspace development
+< ii  locales                       2.36-9+deb12u14                all          GNU C Library: National Language (locale) data [support]
+---
+> ii  libzstd1:amd64                1.5.4+dfsg2-5+deb12u1          amd64        fast lossless compression algorithm
+> ii  linux-libc-dev:amd64          6.1.194-1                      amd64        Linux support headers for userspace development
+> ii  locales                       2.36-9+deb12u15                all          GNU C Library: National Language (locale) data [support]
+305c305
+< ii  patch                         2.7.6-7                        amd64        Apply a diff file to an original
+---
+> ii  patch                         2.7.6-7+deb12u1                amd64        Apply a diff file to an original
+317c317
+< ii  rsync                         3.2.7-1+deb12u6                amd64        fast, versatile, remote (and local) file-copying tool
+---
+> ii  rsync                         3.5.0+ds1-0+deb12u1            amd64        fast, versatile, remote (and local) file-copying tool
+335c335
+< ii  tzdata                        2026e-0+deb12u1                all          time zone and daylight-saving time data
+---
+> ii  tzdata                        2026f-0+deb12u1                all          time zone and daylight-saving time data
